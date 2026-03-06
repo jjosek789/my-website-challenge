@@ -6,5 +6,11 @@ variable "project_id" {
 variable "region" {
   description = "The GCP region to deploy resources in"
   type        = string
-  default     = "us-central1"
+  default     = "australia-southeast1"
+}
+
+variable "domain_name" {
+  description = "The root domain name"
+  type        = string
+  default     = "jovaljose.info"
 }
